@@ -88,7 +88,7 @@ eBPF安全开发与攻防对抗系列（已完结）
  
 课程目录
 
-<img width="4478" height="10818" alt="image" src="https://github.com/user-attachments/assets/171cb2bc-820e-4829-801b-056de93e3d32" />
+<img width="4478" height="10818" alt="image" src="https://github.com/user-attachments/assets/4cd1c7ea-9e91-4c3d-b832-eb298285fc1f" />
 
 ## Frida源码情景分析(16最后版本)
 
